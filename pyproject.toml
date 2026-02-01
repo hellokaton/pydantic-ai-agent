@@ -1,0 +1,18 @@
+[project]
+name = "pydantic-ai-fastapi-demo"
+version = "0.1.0"
+description = "FastAPI + PydanticAI demo with Claude 3.7"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "pydantic-ai",
+  "python-dotenv",
+]
+
+[tool.uv]
+dev-dependencies = [
+  "ruff",
+  "pyright",
+]
